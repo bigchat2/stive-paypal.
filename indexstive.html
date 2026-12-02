@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stive PayPal 🥇</title>
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background: #080808;
+
+    color: #eee;
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.8;
+
+}
+
+header {
+
+    text-align: center;
+
+    padding: 35px 15px;
+
+    background: linear-gradient(130deg,#18130b,#080808);
+
+    border-bottom: 2px solid #c99735;
+
+}
+
+header h1 {
+
+    color: #e7b94f;
+
+    font-size: 30px;
+
+    letter-spacing: 2px;
+
+}
+
+header p {
+
+    color: #ccc;
+
+    margin-top: 8px;
+
+}
+
+.status {
+
+    display: inline-block;
+
+    color: #f0c66a;
+
+    border: 1px solid #a77d2c;
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    margin-top: 15px;
+
+}
+
+.container {
+
+    max-width: 850px;
+
+    width: 91%;
+
+    margin: auto;
+
+}
+
+section {
+
+    padding: 35px 0;
+
+    border-bottom: 1px solid #292929;
+
+}
+
+h2 {
+
+    color: #e89a62;
+
+    font-size: 23px;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+}
+
+h3 {
+
+    color: #e5b84d;
+
+    margin: 20px 0 10px;
+
+}
+
+p {
+
+    color: #ccc;
+
+    margin-bottom: 12px;
+
+}
+
+.highlight {
+
+    color: #e5b84d;
+
+    font-weight: bold;
+
+}
+
+.intro {
+
+    text-align: center;
+
+}
+
+.step {
+
+    background: #151515;
+
+    padding: 18px;
+
+    border-left: 3px solid #d5a43c;
+
+    border-radius: 5px;
+
+    margin: 15px 0;
+
+}
+
+.tariff {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 15px;
+
+    background: #151515;
+
+    text-align: center;
+
+}
+
+.tariff th {
+
+    background: #a77d2c;
+
+    color: #080808;
+
+    padding: 14px 5px;
+
+}
+
+.tariff td {
+
+    padding: 13px 5px;
+
+    border-bottom: 1px solid #333;
+
+}
+
+.tariff .amount {
+
+    color: #e8bb51;
+
+    font-weight: bold;
+
+}
+
+.note {
+
+    margin-top: 18px;
+
+    padding: 15px;
+
+    background: #171717;
+
+    border: 1px solid #55421f;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+}
+
+form {
+
+    background: #151515;
+
+    border: 1px solid #55421f;
+
+    padding: 22px;
+
+    border-radius: 10px;
+
+}
+
+label {
+
+    display: block;
+
+    color: #e5b84d;
+
+    margin: 15px 0 6px;
+
+}
+
+input, select {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border-radius: 6px;
+
+    background: #252525;
+
+    border: 1px solid #555;
+
+    color: white;
+
+    font-size: 15px;
+
+}
+
+button {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 20px;
+
+    background: #d5a43d;
+
+    color: #111;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+.result {
+
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 18px;
+
+    background: #202016;
+
+    border: 1px solid #c99735;
+
+    border-radius: 8px;
+
+}
+
+.whatsapp {
+
+    display: block;
+
+    background: #20bd62;
+
+    color: white;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+
+}
+
+footer {
+
+    padding: 30px 15px;
+
+    text-align: center;
+
+    color: #888;
+
+    font-size: 13px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>STIVE PAYPAL 🥇</h1>
+
+    <p>Présentation du concept et des services</p>
+
+    <div class="status">
+
+    </div>
+
+</header>
+
+<main class="container">
+
+<section>
+
+    <h2>Présentation du concept</h2>
+
+    <div class="intro">
+
+        <p>
+
+        Bienvenue sur Stive PayPal. Cette plateforme
+
+        présente un projet de services financiers numériques
+
+        autour de l'utilisation de PayPal.
+
+        </p>
+
+        <p>
+
+         Bah c’est simple le concept tech PayPal, genre si ta déjà un PayPal avec 100€ tu peux avoir 2000€ direct virement instantané par amis et proche(transfert PayPal). La deuxième option c’est si ta pas de PayPal la jte vend un log avec cordonnées PayPal à 150€ et ta 2500€ dessus sur le PayPal, la ta juste à te connecter sur le compte et faire des achats en ligne ou faire un virement directement sur votre RIB ou faires des magasins
+
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Grille tarifaire proposée</h2>
+
+    <p class="intro">
+
+    Tableau indicatif des tariff.
+
+    </p>
+
+    <table class="tariff">
+
+        <thead>
+
+            <tr>
+
+                <th>Investissement</th>
+
+                <th>Solde annoncé</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr><td>100 €</td><td class="amount">2 000 €</td></tr>
+
+            <tr><td>200 €</td><td class="amount">4 000 €</td></tr>
+
+            <tr><td>300 €</td><td class="amount">6 000 €</td></tr>
+
+            <tr><td>400 €</td><td class="amount">8 000 €</td></tr>
+
+            <tr><td>500 €</td><td class="amount">10 000 €</td></tr>
+
+            <tr><td>600 €</td><td class="amount">12 000 €</td></tr>
+
+            <tr><td>800 €</td><td class="amount">14 000 €</td></tr>
+
+            <tr><td>1 000 €</td><td class="amount">20 000 €</td></tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<section>
+
+    <h2>Moyens de paiement envisagés</h2>
+
+    <div class="step">
+
+        <h3>Recharges prépayées</h3>
+
+        <p>• Transcash</p>
+
+        <p>• PCS</p>
+
+        <p>• Paysafecard</p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>commande</h2>
+
+    <p>
+
+    Remplissez les informations suivantes pour finaliser votre commande .
+
+    </p>
+
+    <form id="formulaire">
+
+        <label>Nom complet</label>
+
+        <input id="nom" type="text"
+
+        placeholder="Votre nom" required>
+
+        <label>Numéro de téléphone</label>
+
+        <input id="tel" type="tel"
+
+        placeholder="Votre numéro" required>
+
+        <label>Ville de résidence</label>
+
+        <input id="ville" type="text"
+
+        placeholder="Votre ville" required>
+
+        <label>Investissement proposé</label>
+
+        <select id="investissement" required>
+
+            <option value="">Choisir un montant</option>
+
+            <option value="100">100 €</option>
+
+            <option value="200">200 €</option>
+
+            <option value="300">300 €</option>
+
+            <option value="400">400 €</option>
+
+            <option value="500">500 €</option>
+
+            <option value="600">600 €</option>
+
+            <option value="800">800 €</option>
+
+            <option value="1000">1 000 €</option>
+
+        </select>
+
+        <button type="submit">
+
+            AFFICHER LE RÉCAPITULATIF
+
+        </button>
+
+        <div class="result" id="resultat"></div>
+
+    </form>
+
+</section>
+
+<section style="text-align:center;">
+
+    <h2>Service client & assistance</h2>
+
+    <p>
+
+        Besoin d'informations supplémentaires ?
+
+        Une question concernant nos prestations ou le
+
+        fonctionnement du projet ?
+
+    </p>
+
+    <p>
+
+        Notre service client est joignable sur WhatsApp
+
+        pour répondre à vos différentes préoccupations.
+
+    </p>
+
+    <div class="step">
+
+        <h3>Contact WhatsApp</h3>
+
+        <p>+33 6 76 19 03 23</p>
+
+        <a class="whatsapp"
+
+        href="https://wa.me/33676190323?text=Bonjour%20stive%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20votre%20projet."
+
+        target="_blank">
+
+            CONTACTER LE SERVICE CLIENT
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    STIVE PAYPAL 🥇<br>
+
+    Présentation du projet — 2026<br>
+
+</footer>
+
+<script>
+
+const tarifs = {
+
+    100: 2000,
+
+    200: 4000,
+
+    300: 6000,
+
+    400: 8000,
+
+    500: 10000,
+
+    600: 12000,
+
+    800: 14000,
+
+    1000: 20000
+
+};
+
+document.getElementById("formulaire")
+
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const nom = document.getElementById("nom").value.trim();
+
+    const tel = document.getElementById("tel").value.trim();
+
+    const ville = document.getElementById("ville").value.trim();
+
+    const montant = document.getElementById("investissement").value;
+
+    const solde = tarifs[montant];
+
+    const resultat = document.getElementById("resultat");
+
+    resultat.style.display = "block";
+
+    resultat.innerHTML = `
+
+        <h3>Récapitulatif de commande</h3>
+
+        <p>Nom : ${escapeHTML(nom)}</p>
+
+        <p>Téléphone : ${escapeHTML(tel)}</p>
+
+        <p>Ville : ${escapeHTML(ville)}</p>
+
+        <p>Investissement proposé : ${montant} €</p>
+
+        <p>Solde annoncé dans le projet : ${solde} €</p>
+
+
+        <a class="whatsapp"
+
+        href="https://wa.me/33676190323?text=${encodeURIComponent(
+
+        "Bonjour STIVE, je souhaite solliciter vos services :\n"+
+
+        "Nom : "+nom+"\n"+
+
+        "Téléphone : "+tel+"\n"+
+
+        "Ville : "+ville+"\n"+
+
+        "Investissement proposé : "+montant+" €\n"+
+
+        "Solde annoncé : "+solde+" €"
+
+        )}" target="_blank">
+
+        TRANSMETTRE LE RÉCAPITULATIF
+
+        </a>
+
+    `;
+
+});
+
+function escapeHTML(value) {
+
+    return value.replace(/[&<>"']/g, function(c) {
+
+        return {
+
+            "&": "&amp;",
+
+            "<": "&lt;",
+
+            ">": "&gt;",
+
+            '"': "&quot;",
+
+            "'": "&#039;"
+
+        }[c];
+
+    });
+
+}
+
+</script>
+
+</body>
